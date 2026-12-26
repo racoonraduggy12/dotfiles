@@ -3,27 +3,27 @@
 /* ============================= */
 
 [Colors:Button]
-BackgroundAlternate=133,122,245
+BackgroundAlternate=76,153,99
 BackgroundNormal=0,0,0
 DecorationFocus=170,170,170
 DecorationHover=150,150,150
-ForegroundActive=46,41,95
+ForegroundActive=0,57,26
 ForegroundInactive=160,160,160
-ForegroundLink=198,192,255
+ForegroundLink=152,213,164
 ForegroundNegative=240,1,1
 ForegroundNeutral=255,221,0
-ForegroundNormal=46,41,95
+ForegroundNormal=0,57,26
 ForegroundPositive=128,255,128
 ForegroundVisited=255,102,102
 
 [Colors:Selection]
-BackgroundAlternate=198,192,255
-BackgroundNormal=198,192,255
+BackgroundAlternate=152,213,164
+BackgroundNormal=152,213,164
 DecorationFocus=170,170,170
 DecorationHover=150,150,150
-ForegroundActive=46,41,95
+ForegroundActive=0,57,26
 ForegroundInactive=160,160,160
-ForegroundLink=198,192,255
+ForegroundLink=152,213,164
 ForegroundNegative=240,1,1
 ForegroundNeutral=255,221,0
 ForegroundNormal=255,255,255
@@ -35,9 +35,9 @@ BackgroundAlternate=0,0,0
 BackgroundNormal=0,0,0
 DecorationFocus=170,170,170
 DecorationHover=150,150,150
-ForegroundActive=46,41,95
+ForegroundActive=0,57,26
 ForegroundInactive=225,225,225
-ForegroundLink=198,192,255
+ForegroundLink=152,213,164
 ForegroundNegative=240,1,1
 ForegroundNeutral=255,221,0
 ForegroundNormal=255,255,255
@@ -46,15 +46,15 @@ ForegroundVisited=255,102,102
 
 [Colors:View]
 BackgroundAlternate=5,5,5
-BackgroundNormal=133,122,245
+BackgroundNormal=76,153,99
 DecorationFocus=170,170,170
 DecorationHover=150,150,150
-ForegroundActive=46,41,95
+ForegroundActive=0,57,26
 ForegroundInactive=160,160,160
-ForegroundLink=198,192,255
+ForegroundLink=152,213,164
 ForegroundNegative=240,1,1
 ForegroundNeutral=255,221,0
-ForegroundNormal=46,41,95
+ForegroundNormal=0,57,26
 ForegroundPositive=128,255,128
 ForegroundVisited=255,102,102
 
@@ -65,7 +65,7 @@ DecorationFocus=170,170,170
 DecorationHover=150,150,150
 ForegroundActive=0,0,0
 ForegroundInactive=160,160,160
-ForegroundLink=198,192,255
+ForegroundLink=152,213,164
 ForegroundNegative=240,1,1
 ForegroundNeutral=255,221,0
 ForegroundNormal=0,0,0
@@ -83,9 +83,9 @@ contrast=0
 frameContrast=1
 
 [WM]
-activeBackground=133,122,245
-activeBlend=133,122,245
+activeBackground=76,153,99
+activeBlend=76,153,99
 activeForeground=255,255,255
-inactiveBackground=133,122,245
-inactiveBlend=133,122,245
+inactiveBackground=76,153,99
+inactiveBlend=76,153,99
 inactiveForeground=200,200,200

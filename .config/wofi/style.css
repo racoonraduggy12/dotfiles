@@ -15,20 +15,20 @@ entry {
     padding: 8px;
     border-radius: 8px;
     background-color: rgba(0, 0, 0, 0.2);
-    color: #c6c0ff;
+    color: #98d5a4;
 }
 
 /* App entries */
 element {
     padding: 6px 10px;
     border-radius: 8px;
-    color: #c6c0ff;
+    color: #98d5a4;
 }
 
 /* Teal highlight on selection */
 #entry:selected {
-    background-color: rgba(46,41,95, 0.35); /* teal */
-    color: #c8c3dc;
+    background-color: rgba(0,57,26, 0.35); /* teal */
+    color: #b7ccb8;
 
 
 /* Optional: icon spacing */

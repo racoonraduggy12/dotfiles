@@ -6,13 +6,14 @@
 local terminal    = "kitty"
 local fileManager = "dolphin"
 local menu        = "wofi --show drun"
-
 local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 
 -- Example binds, see https://wiki.hypr.land/configuring/core/binds/ for more
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd(terminal))
 local closeWindowBind = hl.bind(mainMod .. " + C", hl.dsp.window.close())
 -- closeWindowBind:set_enabled(false)
+hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("/home/seppukuchi/.config/hypr/staticwp.sh"))
+hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd("/home/seppukuchi/.config/hypr/movingwp.sh"))
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + K", hl.dsp.exec_cmd("kate"))
@@ -81,8 +82,10 @@ hl.bind("XF86AudioPrev",  hl.dsp.exec_cmd("playerctl previous"),   { locked = tr
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("/home/daniel/.local/bin/time-overlay.py"))
 hl.bind(mainMod .. " + S", hl.dsp.exec_cmd("/home/daniel/.config/hypr/screenshot.sh"))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("/home/daniel/.config/hypr/bkwrapper.sh"))
+hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd("source ~/.config/hypr/cyclewp.sh"))
 hl.bind(mainMod .. " + PERIOD", hl.dsp.exec_cmd("rofimoji --selector wofi --action type"))
 hl.bind(mainMod .. " + F", hl.dsp.exec_cmd("firefox"))
 
 -- Toggle fullscreen with mainMod + shift + f
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ action = "toggle" }))
+hl.bind(mainMod .. " + G", hl.dsp.exec_cmd("source /home/seppukuchi/.config/hypr/hyprglasstoggle.sh"))

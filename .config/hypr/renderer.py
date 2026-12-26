@@ -126,4 +126,14 @@ with open("/home/daniel/.local/share/org.kde.syntax-highlighting/themes/Vim Dark
     f.write(rendered)
 
 
+with open("/home/daniel/.config/matugen/templates/bkclockslop.py.template") as f:
+    template = jinja2.Template(f.read())
+
+# Render template with palette
+rendered = template.render(colors=palette)
+
+# Write config
+with open("/home/daniel/.config/hypr/bkclockslop.py", "w") as f:
+    f.write(rendered)
+
 

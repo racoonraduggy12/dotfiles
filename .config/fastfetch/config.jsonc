@@ -4,8 +4,8 @@
     "type": "auto",
     "source": "",
     "color": {
-      "1": "#c6c0ff",
-      "2": "#c6c0ff",
+      "1": "#98d5a4",
+      "2": "#98d5a4",
       "3": "",
       "4": "",
       "5": "",
@@ -37,7 +37,7 @@
     "hideCursor": false,
     "separator": ": ",
     "color": {
-      "keys": "#c6c0ff",
+      "keys": "#98d5a4",
       "title": "",
       "output": "",
       "separator": ""

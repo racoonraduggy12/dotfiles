@@ -1,21 +1,21 @@
 /* Window Base */
 window {
     background-color: rgba(0, 0, 0, 0.5); /* leave alpha as-is or use a placeholder */
-    color: #857af5;
+    color: #4c9963;
     border-radius: 14px;
 }
 
 /* Buttons */
 button {
-    color: #857af5;
+    color: #4c9963;
     background-color: #00000000;
     background-image: none;
-    border: 1px solid #857af5;
+    border: 1px solid #4c9963;
     border-radius: 8px;
 }
 button:hover {
     background-color: rgba(0, 0, 0, 0.30);
-    border: 2px solid #2e295f;
+    border: 2px solid #00391a;
 }
 button:active {
     background-color: rgba(0, 0, 0, 0.97);
@@ -24,11 +24,11 @@ button:active {
 
 /* Labels & Headerbars */
 label {
-    color: #857af5;
+    color: #4c9963;
     background-color: #00000000;
 }
 headerbar {
-    color: #857af5;
+    color: #4c9963;
     background-color: rgba(0, 0, 0, 0.5);
 }
 
@@ -36,14 +36,14 @@ headerbar {
 element {
     padding: 6px 10px;
     border-radius: 8px;
-    color: #857af5;
+    color: #4c9963;
 }
 
 textview,
 textview text {
     background-color: #00000000;
     background-image: none;
-    border: 1px solid #857af5;
+    border: 1px solid #4c9963;
     border-radius: 8px;
 }
 
@@ -54,7 +54,7 @@ textview.view text {
     background: transparent;
     background-image: none;
     box-shadow: none;
-    color: #857af5;
+    color: #4c9963;
 }
 
 scrolledwindow,

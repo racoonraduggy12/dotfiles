@@ -59,7 +59,7 @@ hl.layout.register("spiral", {
 hl.workspace_rule({
     workspace = "1",
     layout = "dwindle",
-    monitor = "HDMI-A-1",
+    monitor = "HDMI-A-2",
     default = true,
     persistent = true
 })
@@ -67,7 +67,7 @@ hl.workspace_rule({
 hl.workspace_rule({
     workspace = "2",
     layout = "scrolling",
-    monitor = "DP-1",
+    monitor = "DP-2",
     default = true,
     persistent = true
 })
@@ -75,7 +75,7 @@ hl.workspace_rule({
 hl.workspace_rule({
     workspace = "3",
     layout = "scrolling",
-    monitor = "DP-2",
+    monitor = "DP-3",
     default = true,
     persistent = true
 })
@@ -84,7 +84,7 @@ hl.workspace_rule({
 hl.workspace_rule({
     workspace = "4",
     layout = "dwindle",
-    monitor = "DP-4",
+    monitor = "DP-1",
     default = true,
     persistent = false
 })
@@ -93,7 +93,7 @@ hl.workspace_rule({
 hl.workspace_rule({
     workspace = "5",
     layout = "dwindle",
-    monitor = "HDMI-A-1",
+    monitor = "HDMI-A-2",
     default = false,
     persistent = false
 })
@@ -101,18 +101,18 @@ hl.workspace_rule({
 hl.workspace_rule({
     workspace = "6",
     layout = "scrolling",
-    monitor = "HDMI-A-1",
+    monitor = "HDMI-A-2",
     default = false,
     persistent = false,
-    layout_opts = {
-        direction = "right",
-    }
+--    layout_opts = {
+--        direction = "right",
+--    }
 })
 
 hl.workspace_rule({
     workspace = "7",
     layout = "lua:spiral",
-    monitor = "HDMI-A-1",
+    monitor = "HDMI-A-",
     default = false,
     persistent = false
 })

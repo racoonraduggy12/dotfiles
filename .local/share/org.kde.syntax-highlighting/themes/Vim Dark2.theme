@@ -380,7 +380,7 @@
         "BackgroundColor": "#70000000",
         "BracketMatching": "#4400aa",
         "CodeFolding": "#002b26",
-        "CurrentLine": "#2e295f",
+        "CurrentLine": "#00391a",
         "CurrentLineNumber": "#005d7a",
         "IconBorder": "#70000000",
         "IndentationLine": "#2a00d2",
@@ -439,8 +439,8 @@
             "text-color": "#ff5454"
         },
         "Comment": {
-            "selected-text-color": "#c6c0ff",
-            "text-color": "#c6c0ff"
+            "selected-text-color": "#98d5a4",
+            "text-color": "#98d5a4"
         },
         "CommentVar": {
             "selected-text-color": "#0095ff",
@@ -533,8 +533,8 @@
             "text-color": "#ff0000"
         },
         "Variable": {
-            "selected-text-color": "#857af5",
-            "text-color": "#857af5"
+            "selected-text-color": "#4c9963",
+            "text-color": "#4c9963"
         },
         "VerbatimString": {
             "selected-text-color": "#aa0000",

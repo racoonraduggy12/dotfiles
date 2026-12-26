@@ -78,10 +78,10 @@ class ClockWindow(Gtk.Window):
         clock_text = time
 
         self.label.set_markup(
-            f'<span font="OPTIBankGothic 36" foreground="#220033">'
+            f'<span font="OPTIBankGothic 36" foreground="#4c9963">'
             f'{date_text}\n'
             f'</span>'
-            f'<span font="OPTIBankGothic 92" foreground="#220033">'
+            f'<span font="OPTIBankGothic 92" foreground="#4c9963">'
             f'{clock_text}'
             f'</span>'
         )
@@ -98,4 +98,3 @@ win.connect("destroy", Gtk.main_quit)
 win.show_all()
 
 Gtk.main()
-

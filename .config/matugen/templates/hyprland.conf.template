@@ -367,16 +367,11 @@ windowrule = opacity 1.0, match:class blender, float 0
 windowrule = float 0, match:class xdg-desktop-portal-gtk
 windowrule = opacity 1.0, match:class Tor Browser
 windowrule = opacity 0.75, match:class discord
-<<<<<<< HEAD
-windowrule = match:title Steam Input On-screen Keyboard, move 320 720
-
-=======
 windowrule = opacity 1.0, match:class gimp
 windowrule = opacity 1.0, match:class scriptkitty
 windowrule = opacity 1.0, match:class scriptkitty_last
 windowrule = match:title Steam Input On-screen Keyboard, move 320 720
 windowrule = match:class steam_app_3655376814, opacity 1.0
->>>>>>> 4c024ca (Redo hyprland configuration in lua)
 # Set background 2 seconds after startup
 exec-once = sleep 1 && source ~/.config/hypr/background-setter.sh
 exec-once = fcitx5 -d --replace

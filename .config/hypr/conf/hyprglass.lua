@@ -3,8 +3,8 @@ if hl.plugin.hyprglass then
 
     hg.config({
         default_theme = "dark",
-        default_preset = "glassy",
-        tint_color = 0x77777711,
+        default_preset = "contrasted",
+        tint_color = 0xFFFFFF11,
         bevel_size = 8,
         bevel_strength = 0.0,
         bevel_shadow = 0.65,
@@ -35,10 +35,10 @@ if hl.plugin.hyprglass then
 --        glass_opacity = 0.8,
 --        blur_strength = 2.0,
         blur_strength = 0.0,
-        dark = { brightness = 0.7 },
+        dark = { brightness = 1.2 },
         light = { brightness = 1.2 },
         refraction_flow = 0.0,
-        refraction_spread = 1.0,
+        refraction_spread = 0.1,
     })
 
     hg.preset("contrasted", {
